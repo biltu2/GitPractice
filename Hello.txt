@@ -2,3 +2,4 @@ Hello
 1. This is my first change to this file.
 2. To check the Diff command, this line has been added.
 3. To check again commit
+4. To check cmd whether work after commit.
