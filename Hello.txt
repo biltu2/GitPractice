@@ -4,3 +4,4 @@ Hello
 3. To check again commit
 4. To check cmd whether work after commit.
 5. This line has been added to check Branch cmd.
+6. I am changing this file in local compter then push to remote github.
